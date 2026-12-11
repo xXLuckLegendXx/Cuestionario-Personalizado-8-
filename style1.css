@@ -1,5 +1,5 @@
 body {
-    background-image: url('../imagenes/R.JPG');
+    background-image: url('R.JPG');
     background-repeat: no-repeat;
     background-size: cover;
 
@@ -49,7 +49,7 @@ input {
 }
 
 .img {
-    background-image: url('../imagenes/FELT5.jpg');
+    background-image: url('FELT5.jpg');
     background-size: 1100px;
     background-position: center;
     background-repeat: no-repeat;
@@ -60,7 +60,7 @@ input {
 }
 
 .img1 {
-    background-image: url('../imagenes/FELT4.jpg');
+    background-image: url('FELT4.jpg');
     background-size: 1000px;
     background-position: center;
     background-repeat: no-repeat;
@@ -79,56 +79,56 @@ input {
 }
 
 .img2 {
-    background-image: url('../imagenes/FELT1.jpg');
+    background-image: url('FELT1.jpg');
     background-size: 1000px;
     background-position: center;
     background-repeat: no-repeat;
 }
 
 .img3 {
-    background-image: url('../imagenes/FELT8S.jpg');
+    background-image: url('FELT8S.jpg');
     background-size: 600px;
     background-position: center;
     background-repeat: no-repeat;
 }
 
 .img4 {
-    background-image: url('../imagenes/FELT9.jpg');
+    background-image: url('FELT9.jpg');
     background-size: 1000px;
     background-position: center;
     background-repeat: no-repeat;
 }
 
 .img5 {
-    background-image: url('../imagenes/FELT7.jpg');
+    background-image: url('FELT7.jpg');
     background-size: 1000px;
     background-position: center;
     background-repeat: no-repeat;
 }
 
 .img6 {
-    background-image: url('../imagenes/FELT3.jpg');
+    background-image: url('FELT3.jpg');
     background-size: 1000px;
     background-position: center;
     background-repeat: no-repeat;
 }
 
 .img7 {
-    background-image: url('../imagenes/FELT10.jpg');
+    background-image: url('FELT10.jpg');
     background-size: 1000px;
     background-position: center;
     background-repeat: no-repeat;
 }
 
 .img8 {
-    background-image: url('../imagenes/FELT13.jpg');
+    background-image: url('FELT13.jpg');
     background-size: 1000px;
     background-position: center;
     background-repeat: no-repeat;
 }
 
 .img9 {
-    background-image: url('../imagenes/FELT12.jpg');
+    background-image: url('FELT12.jpg');
     background-size: 1000px;
     background-position: center;
     background-repeat: no-repeat;
@@ -142,7 +142,7 @@ input {
 }
 
 .R {
-    background-image: url('../imagenes/R.jpg');
+    background-image: url('R.jpg');
     background-size: 1000px;
     background-position: center;
     background-repeat: no-repeat;
