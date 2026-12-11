@@ -19,6 +19,7 @@ fieldset
 
 .font-display {
     font-family: "Pipe Fallback", var(--font-unbounded), var(--font-manrope), var(--font-cjk, ui-sans-serif), sans-serif;
+    color: white;
     color: #ffffff;
     font-size: 50px;
     margin: 20px;
