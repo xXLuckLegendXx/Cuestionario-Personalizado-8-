@@ -1,6 +1,6 @@
 body
 {
-    background-image: url('../imagenes/R.jpg');
+    background-image: url('R.jpg');
     background-repeat: no-repeat;
     background-size: cover;
 }
