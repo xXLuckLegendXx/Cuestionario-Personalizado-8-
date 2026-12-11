@@ -4,7 +4,8 @@ body {
     background-size: cover;
 }
 
-fieldset {
+fieldset 
+{
     width: 800px;
     padding: 100px;
     margin: 50px;
